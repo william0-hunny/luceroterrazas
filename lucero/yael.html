@@ -1,0 +1,224 @@
+<html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biografía de Lucero</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0d1117,#1e293b,#111827);
+    color:white;
+    text-align:center;
+}
+
+/* Fondo matemático */
+body::before{
+    content:"π  ∑  √x  x²  ∞  Δ  λ  ∫  y=mx+b  cosθ  sinθ";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    font-size:45px;
+    color:rgba(255,255,255,0.04);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    z-index:-1;
+    padding:40px;
+}
+
+header{
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3em;
+    color:#00e5ff;
+}
+
+header p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+.menu{
+    margin:20px;
+}
+
+button{
+    padding:12px 20px;
+    margin:8px;
+    border:none;
+    border-radius:12px;
+    background:#00e5ff;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#00bcd4;
+    transform:scale(1.05);
+}
+
+.card{
+    width:88%;
+    max-width:950px;
+    margin:auto;
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+    margin-top:20px;
+    display:none;
+    text-align:left;
+}
+
+.card h2{
+    color:#ffd54f;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.card p{
+    margin-bottom:14px;
+    line-height:1.7;
+}
+
+/* Galería */
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:15px;
+    border:3px solid #00e5ff;
+    transition:0.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    margin-top:40px;
+    padding:20px;
+    color:#aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Oscar Yael Lucero Terrazas</h1>
+<p>Biografía temática de Matemáticas</p>
+</header>
+
+<div class="menu">
+<button onclick="mostrar('sobre')">Sobre mí</button>
+<button onclick="mostrar('intereses')">Intereses</button>
+<button onclick="mostrar('mentalidad')">Mentalidad</button>
+<button onclick="mostrar('fotos')">Fotos</button>
+</div>
+
+<div id="sobre" class="card">
+<h2>Sobre mí</h2>
+
+<p>Hola, mi nombre es Oscar Yael Lucero Terrazas y tengo 18 años. Soy una persona con grandes metas y con deseos de superarme en distintos aspectos de la vida.</p>
+
+<p>Me gusta mucho el ajedrez y el boxeo, dos disciplinas que me enseñan estrategia, disciplina, resistencia y mentalidad fuerte.</p>
+
+<p>También disfruto dibujar y hacer manualidades, especialmente la carpintería, porque me gusta crear cosas con mis propias manos.</p>
+
+<p>Soy un gran fan de la serie Hora de Aventura, una serie muy especial para mí porque representa parte importante de mi infancia y buenos recuerdos.</p>
+
+<p>También me gusta la guitarra, aunque todavía sigo aprendiendo.</p>
+
+<p>En la música, mi género favorito es el heavy metal y mi banda favorita es Black Sabbath, aunque en realidad disfruto escuchar muchos estilos diferentes.</p>
+
+<p>Mi sueño es llegar lejos, ya sea en la escuela o en el deporte, para vivir sin preocuparme por el dinero y algún día formar una familia.</p>
+
+<p>Me gusta mucho la lluvia, el frío, los anfibios y la naturaleza en general.</p>
+
+<p>Además, me interesan bastante las matemáticas y la física, y me gustaría estudiar algo relacionado con esas áreas.</p>
+
+<p>También tengo dos hermanas mayores.</p>
+</div>
+
+<div id="intereses" class="card">
+<h2>Intereses</h2>
+
+<p>Uno de mis mayores intereses es el ajedrez. Me apasiona porque combina inteligencia, paciencia, estrategia y visión a futuro.</p>
+
+<p>También me gusta mucho el boxeo, un deporte que admiro por la disciplina física y mental que exige.</p>
+
+<p>Disfruto dibujar y trabajar en manualidades como la carpintería.</p>
+
+<p>La música también es parte importante de mi vida. Mi género favorito es el heavy metal.</p>
+
+<p>Me llaman mucho la atención las matemáticas y la física.</p>
+
+<p>Además, disfruto la lluvia, el clima frío, los anfibios y la naturaleza en general.</p>
+
+</div>
+
+<div id="mentalidad" class="card">
+<h2>Mentalidad</h2>
+
+<p>Soy una persona que siempre busca retos.</p>
+
+<p>La disciplina es una parte fundamental de mi vida.</p>
+
+<p>No me gusta rendirme fácilmente. Si algo es complicado, lo intento hasta entenderlo.</p>
+
+<p>Cada obstáculo es una oportunidad de mejorar.</p>
+
+<p>Mi objetivo es seguir aprendiendo, seguir creciendo y convertirme en una mejor versión de mí mismo cada día.</p>
+
+</div>
+
+<div id="fotos" class="card">
+<h2>Fotos</h2>
+
+<div class="galeria">
+
+<img src="D:\DESCARGAS\drawing\tarea\blogs\lucero/foto1.jpeg">
+<img src="D:\DESCARGAS\drawing\tarea\blogs\lucero/foto2.jpeg">
+<img src="D:\DESCARGAS\drawing\tarea\blogs\lucero/foto3.jpeg">
+<img src="D:\DESCARGAS\drawing\tarea\blogs\lucero/foto4.jpeg">
+
+
+</div>
+
+</div>
+
+<footer>
+Página matemática de Lucero
+</footer>
+
+<script>
+function mostrar(id){
+let cards=document.querySelectorAll('.card');
+cards.forEach(c=>c.style.display="none");
+document.getElementById(id).style.display="block";
+}
+</script>
+
+</body>
+</html>
